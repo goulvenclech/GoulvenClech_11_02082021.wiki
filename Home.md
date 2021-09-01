@@ -3,7 +3,7 @@
 Kasa is a C2C application for renting apartments. Project 11 of the OpenClassrooms "Front End Developer" course. For this project I'm using [TypeScript](https://www.typescriptlang.org/), [React](https://reactjs.org/) and [React Router](https://reactrouter.com/ ) in a [statically typed](https://fr.wikipedia.org/wiki/Typage_statique) [functional](https://en.wikipedia.org/wiki/Functional_programming) paradigm.
 
 **Documentation :**
-- [Home page](https://github.com/GoulvenC/GoulvenClech_11_02082021/wiki) ([project organisation]() | [Repository description]())
+- [Home page](https://github.com/GoulvenC/GoulvenClech_11_02082021/wiki) ([project organisation]() | [repository description]() | [installation]())
 - [technical specifications]() ([tech stack]() | [about TypeScript]() | [Class or function components]())
 - Pages spécifications : [Index]() | [About]() | [Housing]() | [NotFound]()
 
