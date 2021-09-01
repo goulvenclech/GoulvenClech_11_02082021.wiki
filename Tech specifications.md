@@ -22,3 +22,7 @@ Concernant le typage statique avec [TypeScript](https://www.typescriptlang.org/)
 -> L'intégration à l'IDE (dans mon cas VS Code) est très bien faite et rend l'écriture de code très agréable
 
 Néanmoins, je ne suis pas pleinement convaincu par [TypeScript](https://www.typescriptlang.org/) : Premièrement il ne règle pas tout les problèmes de design de JavaScript, par exemple toutes les strutures de données restent mutables. Deuxièmement, ses "unions" sont en fait des variants non-discriminants, qui n'ont pas "conscience" du type qu'elles contiennent (contrairement à des variants discriminants ou types sommes) ce qui empêche de les utiliser pour faire des Switch logiques, nous privant donc d'un des outils les plus pratiques du typage statique.
+
+## Class or functionnal components
+
+Blabla
