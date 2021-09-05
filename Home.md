@@ -22,36 +22,36 @@ Kasa is a C2C application for renting apartments. Project 11 of the OpenClassroo
 
 Description of all the files and folders you'll find after cloning the project :
 
-> `assets/images/` : contient les images placeholders
+> `assets/images/` : contains placeholder images
 >
-> `public/` : contient le fichier JSON mockant le back end
+> `public/` : contains the JSON file mocking the back end
 >
 > `src/` :
 >
-> - `/__test__/` : contient tout les tests de l'application
+> - `/__test__/` : contains all the application tests
 >
-> - `/components/` : contient les composants utilisés dans plusieurs pages de l'application
+> - `/components/` : contains the components used in several pages of the application
 >
-> - `/components/*/` : dossier contenant les composants utilisés par une page donnée
+> - `/components/*/` : folder containing the components used by a given page
 >
-> - `/pages/` : contient tout les composants pages de l'application
+> - `/pages/` : contains all the page components of the application
 >
-> - `App.tsx` : point d'entrée de [React](https://reactjs.org/), logique Router de l'application
+> - `App.tsx` : entry point of [React](https://reactjs.org/), Router logic of the application
 >
-> - `env.d.ts` : variables d'environnements
+> - `env.d.ts` : environment variables
 >
-> `.gitignore` : ignore les dossiers `node_modules/`, `coverage/`, `dist/`, etc
+> `.gitignore` : ignore folders `node_modules/`, `coverage/`, `dist/`, etc
 >
-> `README.md` : le fichier que vous lisez actuellement
+> `README.md` : the file you are currently reading
 >
-> `index.html` : point d'entrée du site
+> `index.html` : website entry point
 >
-> `jest.config.js` & `babel.config.js` : fichiers config pour les tests [Jest](https://jestjs.io)
+> `jest.config.js` & `babel.config.js` : config files for [Jest](https://jestjs.io) testing
 >
-> `package.json` & `yarn.lock` : fichiers utilisés par le gestionnaire de paquet [Yarn](https://yarnpkg.com/)
+> `package.json` & `yarn.lock` : files used by the package manager [Yarn](https://yarnpkg.com/)
 >
-> `postcss.config.js` & `tailwind.config.js` : fichiers config de [PostCSS](https://github.com/postcss/postcss) (et [TailwindCSS](https://tailwindcss.com/))
+> `postcss.config.js` & `tailwind.config.js` : config files [PostCSS](https://github.com/postcss/postcss) (et [TailwindCSS](https://tailwindcss.com/))
 >
-> `tsconfig.json` : fichier config de [TypeScript](https://www.typescriptlang.org/)
+> `tsconfig.json` : config files [TypeScript](https://www.typescriptlang.org/)
 >
-> `vite.config.ts` : fichier config de [Vite JS](https://vitejs.dev/)
+> `vite.config.ts` : config files [Vite JS](https://vitejs.dev/)
