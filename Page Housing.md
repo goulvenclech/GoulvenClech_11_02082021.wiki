@@ -27,3 +27,5 @@ Display a requested houssig offer with all the informations about the place and 
 * [Error](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/error.tsx) (global) : Display an error
 
 * [MissingHousing](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/housing/missing-housing.tsx) : Inform that the requested housing didn't exist or have been deleted
+
+* [Loader](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/loader.tsx) (global) : Show a css animation during loading

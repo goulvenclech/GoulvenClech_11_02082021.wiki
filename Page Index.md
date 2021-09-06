@@ -19,3 +19,5 @@ Home page of Kasa, with the company slogan and a masonry diplaying all the housi
 * [HousingCard](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/index/housing-card.tsx) : Link to a Housing offer, display the cover & title 
 
 * [Error](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/error.tsx) (global) : Display an error
+
+* [Loader](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/loader.tsx) (global) : Show a css animation during loading
