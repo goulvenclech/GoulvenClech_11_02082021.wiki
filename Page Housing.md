@@ -14,7 +14,7 @@ Display a requested houssig offer with all the informations about the place and 
 
 **Effect =>** The Housing Page fetch the back end to get all housings data.
 
-* [Carrousel](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/housing/carrousel.tsx) : Hero of Housing page, display the housing pictures
+* [Carrousel](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/housing/carrousel.tsx) :  Hero of Housing page, display the housing pictures. Will switch between pictures when the user clicks on the next or previous button
 
 * [HousingHeader](https://github.com/GoulvenC/GoulvenClech_11_02082021/blob/main/src/components/housing/housing-header.tsx) : Title, location and tags of a housing
 
