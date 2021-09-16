@@ -13,13 +13,13 @@ I had quickly tried [React](https://reactjs.org/) a while ago but this is my fir
 ## My opinion on TypeScript
 
 Regarding static typing with [TypeScript](https://www.typescriptlang.org/), I found several advantages:
--> Delegate to the compiler the task of checking that there are no type errors, rather than relying on its own vigilance or on tests that we have written
--> Document your code, indicating the type of variables, the interface of the objects and the return type of a function.. which makes it more readable and maintainable
--> The integration with the IDE (in my case VS Code) is very well done and makes writing code very pleasant (errors occure while you're writting and are very explicit)
+- Delegate to the compiler the task of checking that there are no type errors, rather than relying on its own vigilance or on tests that we have written
+- Document your code, indicating the type of variables, the interface of the objects and the return type of a function.. which makes it more readable and maintainable
+- The integration with the IDE (in my case VS Code) is very well done and makes writing code very pleasant (errors occure while you're writting and are very explicit)
 
 Noneless, I am not fully convinced by [TypeScript](https://www.typescriptlang.org/):
--> First, it's still JavaScript, you still can't do a modulo easly, it's still hard to do proper functionnal programming, and data structure are still very poor (everything are hash tables in JS, so for example an array is not really an array, but a list-like hash table, heterogeneous and mutable)
--> Second, TypeScript doesn't have really rich types, like for example its "unions" are in fact non-discriminating variants, which are not "aware" of the type they contain (unlike discriminant variants or sum types) which prevents them from being used to make easy, fun and powerful logical switches on type. And that's sad.
+- First, it's still JavaScript, you still can't do a modulo easly, it's still hard to do proper functionnal programming, and data structure are still very poor (everything are hash tables in JS, so for example an array is not really an array, but a list-like hash table, heterogeneous and mutable)
+- Second, TypeScript doesn't have really rich types, like for example its "unions" are in fact non-discriminating variants, which are not "aware" of the type they contain (unlike discriminant variants or sum types) which prevents them from being used to make easy, fun and powerful logical switches on type. And that's sad.
 
 ## Class or functionnal components
 
