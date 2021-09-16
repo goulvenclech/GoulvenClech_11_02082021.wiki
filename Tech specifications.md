@@ -6,17 +6,19 @@ Kasa is based on [React](https://reactjs.org/), [React Router](https://reactrout
 
 ## My opinion on React
 
-J'avais rapidement essayé [React](https://reactjs.org/) il y a un moment mais ceci est mon premier vrai projet avec. Comparé à [Vue](https://vuejs.org/) je trouve qu'il reste des problèmes de performances, que la courbe d'apprentissage est plus rude et je ne suis pas convaincu par les Hooks (bien qu'ils permettent d'isoler les effets)... Mais à coté de ça, j'ai pu profiter d'un écosystème riche, avec beaucoup de ressources, une très bonne intégration VS Code et avec [TypeScript](https://www.typescriptlang.org/) (meilleure que celle de [Vue](https://vuejs.org/) à l'époque où j'avais essayé), et réaliser une SPA moderne très rapidement et avec des composants bien plus lisibles et épurés qu'en JS Vanilla !
+I had quickly tried [React](https://reactjs.org/) a while ago but this is my first real project with it. Compared to [Vue](https://vuejs.org/) I find that there are still performance issues, that the learning curve is steeper and I'm not yet fully convinced by Hooks.. But besides that, I was able to take advantage of a rich ecosystem, with a lot of resources, a very good VS Code integration and with [TypeScript](https://www.typescriptlang.org/) (better than with [Vue](https://vuejs.org/) at the time I had tried), and realize a modern SPA very quickly and with components much more readable and simple than in JS Vanilla! 
 
 ## My opinion on TypeScript
 
-Concernant le typage statique avec [TypeScript](https://www.typescriptlang.org/), j'y ai trouvé plusieurs avantages : 
--> Déléguer au compilateur le soin de vérifier qu'il n'y a pas d'erreurs de types, plutôt que compter sur sa vigilance ou sur des tests que l'on aurait écrit
--> Documenter son code, en indiquant le type des variables, l'interface des objets et le type de retour d'une fonction... Ce qui le rend plus lisible et maintenable 
--> L'intégration à l'IDE (dans mon cas VS Code) est très bien faite et rend l'écriture de code très agréable
+Regarding static typing with [TypeScript](https://www.typescriptlang.org/), I found several advantages:
+-> Delegate to the compiler the task of checking that there are no type errors, rather than relying on its own vigilance or on tests that we have written
+-> Document your code, indicating the type of variables, the interface of the objects and the return type of a function.. which makes it more readable and maintainable
+-> The integration with the IDE (in my case VS Code) is very well done and makes writing code very pleasant (errors occure while you're writting and are very explicit)
 
-Néanmoins, je ne suis pas pleinement convaincu par [TypeScript](https://www.typescriptlang.org/) : Premièrement il ne règle pas tout les problèmes de design de JavaScript, par exemple toutes les strutures de données restent mutables. Deuxièmement, ses "unions" sont en fait des variants non-discriminants, qui n'ont pas "conscience" du type qu'elles contiennent (contrairement à des variants discriminants ou types sommes) ce qui empêche de les utiliser pour faire des Switch logiques, nous privant donc d'un des outils les plus pratiques du typage statique.
+Noneless, I am not fully convinced by [TypeScript](https://www.typescriptlang.org/):
+-> Firstly it's still JavaScript, you still can't do a modulo easly, it's still hard to do proper functionnal programming, and data structure are still very poor (everything are hash tables in JS, so for example an array is not really an array, but a list-like hash table, heterogeneous and mutable)
+-> Second, TypeScript doesn't have really rich types, like for example its "unions" are in fact non-discriminating variants, which are not "aware" of the type they contain (unlike discriminant variants or sum types) which prevents them from being used to make easy, fun and powerful logical switches on type. And that's sad.
 
 ## Class or functionnal components
 
-Notamment, j'ai beaucoup apprécié les composants fonctionnels, qui sont selon moi plus lisibles, plus maintenable (grâce à l'isolement des effets) et plus testables que les composants de classes. De fait, alors que le projet était demandé en composants classes, je pense qu'il s'agirait d'un mauvais choix en terme de maintenabilité et que cela risque de se transformer en dette technique (car [React](https://reactjs.org/) semble pousser vers les composants fonctionnels) : c'est pourquoi j'ai réalisé l'application uniquement en composant fonctionnel, et que je ferais une branche où je traduirais les principaux composants en classes, afin de comparer durant la soutenance et convaincre de mon choix.
+Bla bla bla
