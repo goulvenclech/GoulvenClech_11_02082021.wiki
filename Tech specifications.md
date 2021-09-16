@@ -21,7 +21,7 @@ Noneless, I am not fully convinced by [TypeScript](https://www.typescriptlang.or
 - First, it's still JavaScript, you still can't do a modulo easly, it's still hard to do proper functionnal programming, and data structure are still very poor (everything are hash tables in JS, so for example an array is not really an array, but a list-like hash table, heterogeneous and mutable)
 - Second, TypeScript doesn't have really rich types, like for example its "unions" are in fact non-discriminating variants, which are not "aware" of the type they contain (unlike discriminant variants or sum types) which prevents them from being used to make easy, fun and powerful logical switches on type. And that's sad.
 
-## Class or functionnal components
+## Class or function components
 
 Also about [React](https://reactjs.org/), I really appreciated the function components which have many advantages in my opinion over the old class components, but also enforce some good practices for the future.
 
